@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-16T12:34:45+08:00",
+ "updated_at": "2026-12-17T12:33:55+08:00",
  "latest": {
-  "farm": "2026-12-16",
-  "supermarket": "2026-12-16",
-  "wholesale": "2026-12-16"
+  "farm": "2026-12-17",
+  "supermarket": "2026-12-17",
+  "wholesale": "2026-12-17"
  },
  "rows": {
-  "farm": 16492,
-  "supermarket": 15515,
-  "wholesale": 10185
+  "farm": 16526,
+  "supermarket": 15547,
+  "wholesale": 10206
  },
  "snapshot": {
-  "db_file": "dalian_market_price_2026-12-16.db",
-  "url": "https://github.com/Meayair/dalian-market-price/releases/download/v2026-12-16/dalian_market_price_2026-12-16.db"
+  "db_file": "dalian_market_price_2026-12-17.db",
+  "url": "https://github.com/Meayair/dalian-market-price/releases/download/v2026-12-17/dalian_market_price_2026-12-17.db"
  },
  "dates": {
   "farm": [
@@ -500,7 +500,8 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "supermarket": [
    "2025-01-02",
@@ -987,7 +988,8 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "wholesale": [
    "2025-01-02",
@@ -1474,7 +1476,8 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ]
  }
 }
